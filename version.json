@@ -1,9 +1,9 @@
 {
   "app": "mani-malt",
-  "version": "1.4.1",
-  "url": "https://github.com/manimalt/mani-malt-updates/releases/download/v1.4.1/Mani-malt.exe",
-  "sha256": "48818fa3073492586f7f7ef72f967d793f9c73722674f1a2c561b9e9d79f61f4",
-  "size": 9570304,
-  "notes": "Kalender neu gestaltet: umschaltbare Monats- und Wochenansicht mit ISO-Kalenderwochen, direkt anklickbaren Tages- und Stundenfeldern, unmittelbarer Terminbearbeitung und gut erkennbaren Terminzeiten. Google-Abgleich und Kundenverwaltung bleiben erhalten.",
-  "signature": "8Ju3FsgIU0/rtA//Cqsg8zdLm3Q9/LRny3mWDZr69Y35yuIbZsEIZau8+KMEzF7IBuAdKDeadmwsdW/F8YmPBg=="
+  "version": "1.5.0",
+  "url": "https://github.com/manimalt/mani-malt-updates/releases/download/v1.5.0/Mani-malt.exe",
+  "sha256": "e11137be43bec6c069dd2aa2a924debe6278361db04e069ea3be988d36e431c2",
+  "size": 9614336,
+  "notes": "Neue Projektzentrale: Baustellenmappen mit Projektnummer, Kunden, Adresse und Status; Angebote, Rechnungsentwürfe, Aufmaß, Kalkulation, Termine und Bauabnahme fest verknüpft. Baustellenfotos und Farbberatungen aus ihrem bestehenden lokalen Speicher öffnen. Vorhandene Unterlagen manuell zuordnen und Aufmaß direkt als Angebot mit Projekt-ID übernehmen. Bestehende Daten bleiben erhalten.",
+  "signature": "7M0ZrerLyLDxXxfwmXbtQk0fdJzgp7JsIpcU1fUbUK6C3yCwFnjdKGakbhlxfSLiOIrySjpu4lJ5aRoXrcoqBQ=="
 }
