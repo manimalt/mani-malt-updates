@@ -1,9 +1,9 @@
 {
   "app": "mani-malt",
-  "version": "1.5.0",
-  "url": "https://github.com/manimalt/mani-malt-updates/releases/download/v1.5.0/Mani-malt.exe",
-  "sha256": "e11137be43bec6c069dd2aa2a924debe6278361db04e069ea3be988d36e431c2",
-  "size": 9614336,
-  "notes": "Neue Projektzentrale: Baustellenmappen mit Projektnummer, Kunden, Adresse und Status; Angebote, Rechnungsentwürfe, Aufmaß, Kalkulation, Termine und Bauabnahme fest verknüpft. Baustellenfotos und Farbberatungen aus ihrem bestehenden lokalen Speicher öffnen. Vorhandene Unterlagen manuell zuordnen und Aufmaß direkt als Angebot mit Projekt-ID übernehmen. Bestehende Daten bleiben erhalten.",
-  "signature": "7M0ZrerLyLDxXxfwmXbtQk0fdJzgp7JsIpcU1fUbUK6C3yCwFnjdKGakbhlxfSLiOIrySjpu4lJ5aRoXrcoqBQ=="
+  "version": "1.5.1",
+  "url": "https://github.com/manimalt/mani-malt-updates/releases/download/v1.5.1/Mani-malt.exe",
+  "sha256": "f1e3792cd52058046440d56ae6c1b03e0b4107afd79c497e630ea6fd746f5683",
+  "size": 9626624,
+  "notes": "Einheitlicher Mani-malt-Briefkopf mit Logo, Kontakt und Anschrift; jährliche, getrennte Angebots- und Rechnungsnummern ab 0001, Festschreiben von Belegen und Druckvorlage für Zahlungserinnerungen. Bisherige Daten bleiben erhalten; steuerliche Pflichtangaben vor Rechnungsversand prüfen.",
+  "signature": "wqn2j2lhTB1qq189k+ekE02JkFC3pIaLjAPw7ySUmjdP8eukdn+MJPice1xItCQgOfWFaiNpXB2iwLiPb6RdDA=="
 }
